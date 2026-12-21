@@ -38,7 +38,7 @@ Sorted by company size (annual revenue / valuation, descending):
 
 ## 🔓 Open-Source
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
 - **[k3s](https://github.com/k3s-io/k3s)** [![GitHub Repo stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers) — Lightweight, CNCF-certified Kubernetes distribution built for IoT, edge computing, and resource-constrained environments.
 - **[Minikube](https://github.com/kubernetes/minikube)** [![GitHub Repo stars](https://img.shields.io/github/stars/kubernetes/minikube?style=social&color=white)](https://github.com/kubernetes/minikube/stargazers) — Official tool for running a local Kubernetes cluster for development and testing.
